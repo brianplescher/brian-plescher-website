@@ -465,6 +465,27 @@ select:focus-visible {
   border-bottom: 1px solid var(--rule);
 }
 
+.qa-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.qa-header .section-title {
+  margin-bottom: 0;
+}
+
+.qa-author-photo {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  flex-shrink: 0;
+}
+
 .qa-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1284,6 +1305,12 @@ select:focus-visible {
   .book-showcase {
     grid-template-columns: 1fr;
     gap: 2.5rem;
+  }
+
+  .qa-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
   }
 
   .qa-grid {
