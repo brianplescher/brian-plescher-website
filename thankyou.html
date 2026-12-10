@@ -1,264 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" id="top">
+<html lang="en">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex">
-  <title>Thank You | Brian L. Plescher</title>
-  <meta name="description"
-    content="Thank you for reaching out to Brian L. Plescher. Your message has been received. Redirecting you to the homepage shortly." />
-
-  <!-- Redirect after 8 seconds -->
-  <meta http-equiv="refresh" content="8;url=https://brianplescher.com/">
-
-  <!-- Canonical / Social -->
+  <title>Your Free Introduction | Brian Plescher</title>
+  <meta name="description" content="Download your free PDF copy of the Introduction to The Directed Author by Brian Plescher.">
   <link rel="canonical" href="https://brianplescher.com/thankyou.html">
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-
-  <!-- Open Graph / Twitter -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Thank You — Brian L. Plescher">
-  <meta property="og:description" content="Your message has been received. Redirecting you to the homepage shortly.">
-  <meta property="og:url" content="https://brianplescher.com/thankyou.html">
-  <meta property="og:image" content="https://brianplescher.com/images/woundwise_cover_seo.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Thank You — Brian L. Plescher">
-  <meta name="twitter:description" content="Your message has been received. Redirecting you to the homepage shortly.">
-  <meta name="twitter:image" content="https://brianplescher.com/images/woundwise_cover_seo.webp">
-
-  <!-- Fonts -->
-  <link rel="preload"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap"
-    as="style">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap"
-    rel="stylesheet">
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-
-  <style>
-    :root {
-      --background: #FAFAFA;
-      --text: #18181B;
-      --muted: #3F3F45;
-      --deepblue: #3D4054;
-      --indigo: #5A6B99;
-      --softshadow: #ececec;
-      --footer: #f5f4f1;
-      --space-xs: .5rem;
-      --space-sm: .75rem;
-      --space-md: 1rem;
-      --space-lg: 1.5rem;
-      --space-xl: 2rem;
-      --space-2xl: 3rem;
-      --space-3xl: 4rem;
-      --text-sm: .875rem;
-      --text-lg: 1.125rem;
-      --text-xl: 1.25rem;
-      --text-2xl: 1.5rem;
-      --text-3xl: 2rem;
-      --border-radius-md: 18px;
-      --transition-base: .2s;
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box
-    }
-
-    html,
-    body {
-      height: 100%;
-      margin: 0;
-      background: var(--background);
-      font-family: 'Inter', sans-serif;
-      color: var(--text);
-      line-height: 1.6;
-      text-align: center;
-      overflow-x: hidden
-    }
-
-    /* Skip link */
-    .skip-link {
-      position: absolute;
-      left: -9999px;
-      top: auto;
-      width: 1px;
-      height: 1px;
-      overflow: hidden;
-    }
-
-    .skip-link:focus {
-      left: 1rem;
-      top: 1rem;
-      width: auto;
-      height: auto;
-      padding: .5rem .75rem;
-      background: #fff;
-      border-radius: 6px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, .12);
-      z-index: 9999
-    }
-
-    /* NAV */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: var(--space-xl)5vw var(--space-lg)4vw;
-      font-size: var(--text-lg)
-    }
-
-    .brand {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      color: var(--muted);
-      font-size: var(--text-xl)
-    }
-
-    .navlinks {
-      display: flex;
-      gap: var(--space-xl);
-      overflow-x: auto;
-      scrollbar-width: none
-    }
-
-    .navlinks::-webkit-scrollbar {
-      display: none
-    }
-
-    .navlinks a {
-      color: var(--muted);
-      text-decoration: none;
-      transition: color var(--transition-base)
-    }
-
-    .navlinks a:hover,
-    .navlinks a:focus {
-      color: var(--deepblue)
-    }
-
-    /* MAIN */
-    main {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      height: calc(100vh - 180px);
-      padding: 0 1.5rem
-    }
-
-    h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: var(--text-3xl);
-      margin-bottom: var(--space-md);
-      opacity: 0;
-      animation: fadeUp .8s ease-out .2s forwards
-    }
-
-    p {
-      font-size: var(--text-lg);
-      color: var(--muted);
-      margin-bottom: var(--space-xl);
-      max-width: 560px;
-      opacity: 0;
-      animation: fadeUp .8s ease-out .4s forwards
-    }
-
-    .btn-home {
-      display: inline-block;
-      background: var(--deepblue);
-      color: #fff;
-      padding: .75rem 1.75rem;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: transform .2s, background .2s;
-      opacity: 0;
-      animation: fadeUp .8s ease-out .6s forwards, pulse 2s ease-in-out infinite 1.6s
-    }
-
-    .btn-home:hover,
-    .btn-home:focus {
-      background: var(--indigo);
-      transform: translateY(-3px);
-      outline: none
-    }
-
-    /* FOOTER */
-    footer {
-      text-align: center;
-      padding: var(--space-2xl) var(--space-lg) var(--space-lg);
-      color: var(--muted);
-      background: var(--footer);
-      font-size: var(--text-sm);
-      border-top: 1px solid #e6e6e6
-    }
-
-    .footer-social {
-      margin: var(--space-2xl)0 var(--space-md)0;
-      text-align: center
-    }
-
-    .footer-social a {
-      display: inline-block;
-      margin: 0 var(--space-sm);
-      color: var(--indigo);
-      font-size: var(--text-2xl);
-      padding: var(--space-sm)
-    }
-
-    .footer-social a:hover,
-    .footer-social a:focus {
-      color: var(--deepblue);
-      background: rgba(224, 230, 234, .44)
-    }
-
-    /* Animations */
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(20px)
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0)
-      }
-    }
-
-    @keyframes pulse {
-
-      0%,
-      100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 rgba(90, 106, 153, 0);
-      }
-
-      50% {
-        transform: scale(1.04);
-        box-shadow: 0 0 12px rgba(90, 106, 153, 0.25);
-      }
-    }
-
-    @media (max-width:730px) {
-      nav {
-        padding: var(--space-lg) var(--space-md)
-      }
-
-      .navlinks {
-        gap: var(--space-md)
-      }
-
-      h1 {
-        font-size: var(--text-2xl)
-      }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-neyokovvv9XcJ-YYjehOU.js"></script>
   <script>
@@ -268,42 +23,64 @@
 </head>
 
 <body>
-  <a class="skip-link" href="#content">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <nav>
-    <div class="brand">Brian L. Plescher</div>
-    <div class="navlinks" role="navigation" aria-label="Main navigation">
-      <a href="/">home</a>
-      <a href="/books/woundwise/">woundwise</a>
-      <a href="/essays.html">essays</a>
-      <a href="/#about">about</a>
-      <a href="/media-kit/">media kit</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo">Brian Plescher</a>
+      <button class="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="/#books-heading">Books</a>
+        <a href="/essays.html">Essays</a>
+        <div class="nav-dropdown">
+          <a href="/#about">About</a>
+          <div class="nav-submenu"><a href="/about/">Bio</a><a href="/media-kit/">Media Kit</a></div>
+        </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main id="content" role="main" aria-labelledby="thankyou-heading">
-    <h1 id="thankyou-heading" tabindex="-1">Thank You!</h1>
-    <p>Your submission has been received. Thanks for signing up.<br>
-      You’ll be redirected to the homepage in about 8 seconds.</p>
-    <a href="/" class="btn-home"><i class="fas fa-arrow-left" aria-hidden="true"></i> Return Home Now</a>
+  <main id="main">
+    <section class="section" aria-labelledby="thankyou-heading" style="padding-top: 8rem; text-align: center;">
+      <div class="container" style="max-width: 640px;">
+        <div class="section-label">You're In</div>
+        <h1 id="thankyou-heading" class="section-title" style="margin-bottom: 1rem;">Here's the Introduction to <em>The Directed Author</em></h1>
+        <p style="margin-bottom: 2rem; color: var(--body);">Thanks for subscribing. You'll get new essays in your inbox when they publish. Download your copy of the Introduction below:</p>
+
+        <div class="book-ctas" style="justify-content: center; margin-top: 0; margin-bottom: 2.5rem;">
+          <a href="/downloads/the-directed-author-introduction.pdf" download="The-Directed-Author-Introduction-Brian-Plescher.pdf" class="btn-primary">Download the Introduction (PDF)</a>
+          <a href="/read.html" class="btn-secondary">Read in Browser →</a>
+        </div>
+
+        <div style="border-top: 1px solid var(--rule); padding-top: 2rem; margin-top: 1rem;">
+          <p style="font-size: 15px; color: var(--muted); margin-bottom: 0.75rem;">Ready for the full book?</p>
+          <p class="book-pricing">Kindle $7.99 / Paperback $14.99 / Hardcover $19.99</p>
+          <div class="book-ctas" style="justify-content: center; margin-top: 0.75rem;">
+            <a href="https://www.amazon.com/Directed-Author-Leadership-Authorship-Collaboration/dp/B0H3HQ341Z" target="_blank" rel="noopener" class="btn-ghost">Buy The Directed Author on Amazon →</a>
+            <a href="/" class="btn-ghost">Back to Homepage</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="footer-social">
-      <a href="https://www.facebook.com/profile.php?id=61575531786740" target="_blank" aria-label="Facebook"
-        rel="noopener"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/brianplescher/" target="_blank" aria-label="Instagram" rel="noopener"><i
-          class="fab fa-instagram"></i></a>
-      <a href="https://www.tiktok.com/@brianplescher" target="_blank" aria-label="TikTok" rel="noopener"><i
-          class="fab fa-tiktok"></i></a>
-      <a href="https://www.youtube.com/@brianplescherauthor" target="_blank" aria-label="YouTube" rel="noopener"><i
-          class="fab fa-youtube"></i></a>
-      <a href="https://www.linkedin.com/in/brianplescher" target="_blank" aria-label="LinkedIn" rel="noopener"><i
-          class="fab fa-linkedin-in"></i></a>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Brian Plescher. All rights reserved.</p>
+      <nav aria-label="Footer navigation">
+        <a href="/">Home</a>
+        <a href="/#books-heading">Books</a>
+        <a href="/essays.html">Essays</a>
+        <a href="/media-kit/">Media Kit</a>
+        <a href="https://sonexial.com">Sonexial</a>
+      </nav>
     </div>
-    &copy; 2026 Brian L. Plescher · Experimental methodologies for collective becoming.
-    <p class="footer-contact" style="margin-top:1rem;font-size:13px;">Contact Brian: <a href="mailto:brian@sonexial.com" style="color:inherit;text-decoration:underline;">brian@sonexial.com</a></p>
+    <p class="footer-contact">Contact Brian: <a href="mailto:brian@sonexial.com">brian@sonexial.com</a></p>
   </footer>
+
+  <script src="/js/nav.js" defer></script>
 </body>
 
 </html>

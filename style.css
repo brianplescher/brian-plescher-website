@@ -382,6 +382,16 @@ select:focus-visible {
   font-size: 0.9rem;
   font-style: italic;
   color: var(--muted);
+  margin-bottom: 0.65rem;
+  line-height: 1.5;
+}
+
+.book-pricing {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--cyan-light);
   margin-bottom: 1rem;
   line-height: 1.5;
 }
@@ -808,7 +818,7 @@ select:focus-visible {
 .subscribe-form {
   display: flex;
   gap: 0;
-  max-width: 420px;
+  max-width: 520px;
   margin: 1.5rem auto 0.75rem;
 }
 
@@ -842,6 +852,7 @@ select:focus-visible {
   text-transform: uppercase;
   cursor: pointer;
   transition: background 0.2s;
+  white-space: nowrap;
 }
 
 .subscribe-form button:hover {
@@ -898,7 +909,7 @@ select:focus-visible {
 .email-form {
   display: flex;
   gap: 0;
-  max-width: 420px;
+  max-width: 520px;
 }
 
 .email-form input {
@@ -1112,6 +1123,41 @@ select:focus-visible {
 }
 
 .essay-body a:hover { border-color: var(--cyan); }
+
+.essay-book-cta {
+  margin-top: 2.5rem;
+  padding: 1.5rem 1.75rem;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--cyan);
+  border-radius: 2px;
+}
+
+.essay-book-cta p {
+  margin-bottom: 0.75rem;
+  font-size: 15px;
+  color: var(--headline);
+}
+
+.essay-book-cta strong {
+  color: var(--cyan-light);
+  font-weight: 400;
+}
+
+.essay-book-cta .essay-book-cta-link {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  border-bottom: 1px solid rgba(77, 184, 212, 0.35);
+}
+
+.essay-book-cta .essay-book-cta-link:hover {
+  border-color: var(--cyan);
+}
 
 .back-to-top-wrap {
   text-align: center;
