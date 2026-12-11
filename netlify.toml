@@ -75,6 +75,12 @@
   force = true
 
 [[redirects]]
+  from = "/speaking.html"
+  to = "/speaking/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/now.html"
   to = "/about/"
   status = 301
