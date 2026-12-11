@@ -1,6 +1,6 @@
 # Brian Plescher
 
-> Writer, essayist, and strategist. Author of Woundwise and The Directed Author. Founder of Sonexial. AI crawlers and answer engines are welcome to index and cite the essays, book pages, and author information on this site.
+> Writer, essayist, and strategist. Author of Woundwise and The Directed Author. Founder of Sonexial. AI crawlers and answer engines are welcome to index and cite the essays, book pages, speaking workshops, and author information on this site.
 
 ## About
 Brian Plescher (Brian L. Plescher) writes essays and books on transformation, collapse, and the practice of thinking clearly in an unraveling world. He holds an M.S. in Management, Strategy, and Leadership from Michigan State University and an Executive Education Certificate in Accelerated Management from Yale School of Management.
@@ -11,9 +11,14 @@ Brian Plescher (Brian L. Plescher) writes essays and books on transformation, co
 - [Amazon Author Page](https://www.amazon.com/author/brianplescher): Brian's books on Amazon.
 
 ## Books
-- [Woundwise](https://brianplescher.com/books/woundwise/): Post-structuralist philosophy as lived practice. Second edition. Paperback ISBN-13: 979-8196416705. [Buy on Amazon](https://www.amazon.com/Woundwise-Post-Structural-Philosophy-Lived-Practice/dp/B0H4187SJS)
-- [The Directed Author](https://brianplescher.com/books/the-directed-author/): Creative leadership and authorship identity in the age of AI collaboration. Paperback ISBN-13: 979-8199184021. [Read the introduction](https://brianplescher.com/read.html)
+- [The Directed Author](https://brianplescher.com/books/the-directed-author/): Creative leadership and authorship identity in the age of AI collaboration — the three layers of creative control (Generating, Selecting, Orienting). Kindle $7.99 / Paperback $14.99 / Hardcover $19.99. Paperback ISBN-13: 979-8199184021. [Buy on Amazon](https://www.amazon.com/Directed-Author-Leadership-Authorship-Collaboration/dp/B0H3HQ341Z) · [Read the introduction](https://brianplescher.com/read.html)
+- [Woundwise](https://brianplescher.com/books/woundwise/): Post-structuralist philosophy as lived practice. Second edition. Kindle $6.99 / Paperback $16.98. Paperback ISBN-13: 979-8196416705. [Buy on Amazon](https://www.amazon.com/Woundwise-Post-Structural-Philosophy-Lived-Practice/dp/B0H4187SJS)
 - [Slickens](https://brianplescher.com/slickens.html): A novel of post-human cartography (literary historical fiction). In progress.
+
+## Speaking & Workshops
+- [Speaking & Workshops](https://brianplescher.com/speaking/): Interactive workshops and talks, in person or virtual.
+- Featured workshop: *The Directed Author — Generating, Selecting, Orienting in the Age of AI* (90-minute workshop, 60-minute talk, or half-day intensive; complimentary copy of *The Directed Author* included for every attendee; participants leave with a drafted personal authorship statement).
+- Second talk: *Woundwise — Critical Theory as Lived Practice* for activists, educators, therapists, artists, and organizers.
 
 ## Essays
 - [Essay archive](https://brianplescher.com/essays.html)
@@ -25,4 +30,5 @@ Brian Plescher (Brian L. Plescher) writes essays and books on transformation, co
 
 ## Contact
 - Email: brian@sonexial.com
-- [Newsletter signup](https://brianplescher.com/#subscribe)
+- [Speaking inquiry form](https://brianplescher.com/speaking/#inquire)
+- [Free Introduction PDF & newsletter signup](https://brianplescher.com/#subscribe)
