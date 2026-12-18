@@ -81,6 +81,12 @@
   force = true
 
 [[redirects]]
+  from = "/free.html"
+  to = "/free/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/now.html"
   to = "/about/"
   status = 301
